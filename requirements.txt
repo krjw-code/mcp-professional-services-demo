@@ -1,0 +1,4 @@
+# Enterprise MCP Server Demo - Requirements
+# Install with: pip install -r requirements.txt
+
+mcp[cli]>=1.2.0
